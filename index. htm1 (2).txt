@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>عالم كرة القدم | أخبار وتحليلات</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #080d18;
+    color: white;
+}
+
+header {
+    background: #101a2b;
+    padding: 20px;
+    border-bottom: 2px solid #087bff;
+    text-align: center;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #1685ff;
+}
+
+header p {
+    color: #aaa;
+    margin-top: 8px;
+}
+
+nav {
+    background: #14233a;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 9px 14px;
+    border-radius: 7px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background: #087bff;
+}
+
+.hero {
+    margin: 20px;
+    padding: 65px 20px;
+    text-align: center;
+    border-radius: 15px;
+    background:
+    linear-gradient(135deg, #06142e, #123d75, #07101f);
+    border: 1px solid #1685ff;
+}
+
+.hero h1 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    color: #d0d9e8;
+    line-height: 2;
+}
+
+.hero button {
+    background: #087bff;
+    border: none;
+    color: white;
+    padding: 13px 25px;
+    margin-top: 20px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.container {
+    padding: 20px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.section-title {
+    border-right: 5px solid #087bff;
+    padding-right: 12px;
+    margin: 30px 0 20px;
+    font-size: 23px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 18px;
+}
+
+.card {
+    background: #14233a;
+    border: 1px solid #263d5e;
+    border-radius: 12px;
+    padding: 22px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: #1685ff;
+}
+
+.card .icon {
+    font-size: 35px;
+    margin-bottom: 12px;
+}
+
+.card h3 {
+    color: #45a0ff;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #bdc8d8;
+    line-height: 1.8;
+}
+
+.match {
+    background: #14233a;
+    padding: 18px;
+    margin-bottom: 12px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.score {
+    color: #45a0ff;
+    font-weight: bold;
+}
+
+.team {
+    font-weight: bold;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #14233a;
+    text-align: center;
+}
+
+th, td {
+    padding: 13px 8px;
+    border-bottom: 1px solid #263d5e;
+}
+
+th {
+    background: #087bff;
+}
+
+footer {
+    background: #101a2b;
+    text-align: center;
+    padding: 30px;
+    margin-top: 40px;
+    color: #aaa;
+    line-height: 2;
+}
+
+footer span {
+    color: #1685ff;
+}
+
+@media(max-width: 500px) {
+    .hero h1 {
+        font-size: 25px;
+    }
+
+    nav {
+        gap: 4px;
+    }
+
+    nav a {
+        font-size: 13px;
+        padding: 8px;
+    }
+
+    .match {
+        font-size: 13px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">⚽ عالم كرة القدم</div>
+    <p>منصتك الشاملة لأخبار وتحليلات كرة القدم</p>
+</header>
+
+<nav>
+    <a href="#home">الرئيسية</a>
+    <a href="#news">الأخبار</a>
+    <a href="#matches">المباريات</a>
+    <a href="#analysis">التحليلات</a>
+    <a href="#standings">الترتيب</a>
+</nav>
+
+<section class="hero" id="home">
+    <h1>عالم كرة القدم بين يديك</h1>
+    <p>
+        تابع أخبار الأندية العالمية، واكتشف التحليلات
+        والإحصائيات الرياضية في منصة واحدة.
+    </p>
+    <button onclick="document.getElementById('news').scrollIntoView({behavior:'smooth'})">
+        اكتشف عالم الكرة
+    </button>
+</section>
+
+<main class="container">
+
+<h2 class="section-title" id="news">📰 الأقسام الرياضية</h2>
+
+<div class="cards">
+
+<div class="card">
+    <div class="icon">🌍</div>
+    <h3>أخبار كرة القدم</h3>
+    <p>تابع آخر أخبار كرة القدم العالمية والمحلية.</p>
+</div>
+
+<div class="card">
+    <div class="icon">📊</div>
+    <h3>التحليلات الرياضية</h3>
+    <p>تحليل أداء الفرق واللاعبين والإحصائيات.</p>
+</div>
+
+<div class="card">
+    <div class="icon">🏆</div>
+    <h3>البطولات والدوريات</h3>
+    <p>تعرف على الدوريات والبطولات العالمية.</p>
+</div>
+
+<div class="card">
+    <div class="icon">🔄</div>
+    <h3>سوق الانتقالات</h3>
+    <p>تابع أخبار انتقالات اللاعبين بين الأندية.</p>
+</div>
+
+</div>
+
+<h2 class="section-title" id="matches">⚽ مباريات تجريبية</h2>
+
+<div class="match">
+    <span class="team">ريال مدريد</span>
+    <span class="score">VS</span>
+    <span class="team">برشلونة</span>
+</div>
+
+<div class="match">
+    <span class="team">مانشستر سيتي</span>
+    <span class="score">VS</span>
+    <span class="team">ليفربول</span>
+</div>
+
+<div class="match">
+    <span class="team">باريس سان جيرمان</span>
+    <span class="score">VS</span>
+    <span class="team">بايرن ميونخ</span>
+</div>
+
+<h2 class="section-title" id="analysis">📈 التحليلات الرياضية</h2>
+
+<div class="cards">
+
+<div class="card">
+    <div class="icon">⚽</div>
+    <h3>تحليل المباريات</h3>
+    <p>دراسة أسلوب اللعب والخطط التكتيكية.</p>
+</div>
+
+<div class="card">
+    <div class="icon">👑</div>
+    <h3>تحليل اللاعبين</h3>
+    <p>تقييم الأداء والمساهمات الهجومية والدفاعية.</p>
+</div>
+
+</div>
+
+<h2 class="section-title" id="standings">🏆 جدول ترتيب تجريبي</h2>
+
+<table>
+<thead>
+<tr>
+    <th>المركز</th>
+    <th>الفريق</th>
+    <th>النقاط</th>
+</tr>
+</thead>
+
+<tbody>
+<tr>
+    <td>1</td>
+    <td>ريال مدريد</td>
+    <td>85</td>
+</tr>
+
+<tr>
+    <td>2</td>
+    <td>برشلونة</td>
+    <td>82</td>
+</tr>
+
+<tr>
+    <td>3</td>
+    <td>أتلتيكو مدريد</td>
+    <td>75</td>
+</tr>
+</tbody>
+</table>
+
+</main>
+
+<footer>
+    <h3>⚽ عالم كرة القدم</h3>
+    <p>منصة رياضية للأخبار والتحليلات والإحصائيات.</p>
+    <p>جميع الحقوق محفوظة © 2026</p>
+    <span>Football World</span>
+</footer>
+
+</body>
+</html>
