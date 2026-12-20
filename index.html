@@ -1,1 +1,135 @@
 
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>عالم كرة القدم</title>
+<meta name="description" content="أخبار كرة القدم العالمية ونتائج المباريات والترتيب والهدافون والانتقالات والتحليلات التكتيكية.">
+<meta name="theme-color" content="#050505">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#050505;--panel:#0d1220;--line:#1b2a4a;--blue:#1e6fff;--blue2:#6aa5ff;--text:#eef3ff;--mute:#8c9ab8;--r:10px}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{background:var(--bg);color:var(--text);font-family:'Cairo',Tahoma,sans-serif;line-height:1.8}
+a{color:inherit;text-decoration:none}a:hover{color:var(--blue2)}
+:focus-visible{outline:2px solid var(--blue2);outline-offset:2px}
+.wrap{max-width:1100px;margin:auto;padding:0 16px}
+.top{position:sticky;top:0;z-index:10;background:rgba(5,5,5,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:60px}
+.logo{font-weight:800;font-size:1.3rem;color:var(--blue2)}
+nav{display:flex;gap:20px}
+.menu{display:none;background:none;border:1px solid var(--line);color:var(--text);font-size:1.3rem;border-radius:8px;padding:0 12px}
+.hero{position:relative;overflow:hidden;padding:90px 0 80px;background:radial-gradient(ellipse at 50% 120%,#0b2a66,var(--bg) 70%)}
+.pitch i{position:absolute;border:2px solid rgba(30,111,255,.28)}
+.pitch .c{width:300px;height:300px;border-radius:50%;left:50%;top:50%;transform:translate(-50%,-50%)}
+.pitch .l{left:0;right:0;top:50%;border-width:2px 0 0}
+.pitch .b1,.pitch .b2{width:340px;height:120px;left:50%;transform:translateX(-50%)}
+.pitch .b1{top:-2px}.pitch .b2{bottom:-2px}
+.hero-in{position:relative;text-align:center}
+h1{font-size:clamp(2rem,6vw,3.6rem);font-weight:800;line-height:1.3}
+.hero p{color:var(--mute);margin:12px 0 26px;font-size:1.1rem}
+.cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.btn{background:var(--blue);padding:10px 26px;border-radius:var(--r);font-weight:600}
+.btn:hover{background:#3a82ff;color:#fff}.btn.ghost{background:none;border:1px solid var(--blue)}
+section{padding:44px 0 8px}
+h2{font-size:1.6rem;border-right:4px solid var(--blue);padding-right:12px}
+.stamp{color:var(--mute);font-size:.85rem;margin:4px 16px 16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.card img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}
+.pad{padding:14px}.card h3{font-size:1.05rem;margin:4px 0}.card p,small{color:var(--mute);font-size:.9rem}
+.sel{display:block;margin-bottom:12px;color:var(--mute)}
+select{background:var(--panel);color:var(--text);border:1px solid var(--line);border-radius:8px;padding:6px 10px;margin-right:8px;font:inherit}
+.match{display:grid;grid-template-columns:1fr 130px 1fr;align-items:center;text-align:center;background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:12px;margin-bottom:8px}
+.mid{display:flex;flex-direction:column}.score{color:var(--blue2)}
+.scroll{overflow-x:auto;border:1px solid var(--line);border-radius:var(--r)}
+table{width:100%;border-collapse:collapse;min-width:520px;text-align:center}
+th,td{padding:10px 8px;border-bottom:1px solid var(--line)}
+th{background:var(--panel);color:var(--blue2)}td:nth-child(2){text-align:right}
+.empty{border:1px dashed var(--line);border-radius:var(--r);padding:28px 16px;text-align:center;color:var(--mute)}
+footer{margin-top:60px;padding:24px 0;border-top:1px solid var(--line);color:var(--mute);font-size:.85rem;text-align:center}
+@media(max-width:720px){
+.menu{display:block}
+nav{display:none;position:absolute;top:60px;right:0;left:0;flex-direction:column;gap:0;background:var(--bg);border-bottom:1px solid var(--line)}
+nav.open{display:flex}nav a{padding:12px 20px;border-top:1px solid var(--line)}
+.match{grid-template-columns:1fr 100px 1fr;font-size:.9rem}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap bar">
+<a class="logo" href="#top">عالم كرة القدم</a>
+<button class="menu" aria-label="القائمة" aria-expanded="false">☰</button>
+<nav id="nav"><a href="#news">الأخبار</a><a href="#matches">المباريات</a><a href="#standings">الترتيب</a><a href="#scorers">الهدافون</a><a href="#transfers">الانتقالات</a><a href="#analysis">التحليلات</a></nav>
+</div></header>
+<section class="hero" id="top">
+<div class="pitch" aria-hidden="true"><i class="c"></i><i class="l"></i><i class="b1"></i><i class="b2"></i></div>
+<div class="wrap hero-in">
+<h1>كل كرة القدم في مكان واحد</h1>
+<p>أخبار، نتائج، ترتيب، هدافون، انتقالات وتحليلات تكتيكية.</p>
+<div class="cta"><a class="btn" href="#matches">مباريات اليوم</a><a class="btn ghost" href="#analysis">اقرأ التحليلات</a></div>
+</div>
+</section>
+<main class="wrap">
+<section id="news"><h2>أخبار كرة القدم</h2><p class="stamp" id="news-stamp"></p><div id="news-box"></div></section>
+<section id="matches"><h2>نتائج ومواعيد المباريات</h2><p class="stamp" id="matches-stamp"></p><div id="matches-box"></div></section>
+<section id="standings"><h2>ترتيب الدوريات</h2><p class="stamp" id="standings-stamp"></p><div id="standings-box"></div></section>
+<section id="scorers"><h2>الهدافون والإحصائيات</h2><p class="stamp" id="scorers-stamp"></p><div id="scorers-box"></div></section>
+<section id="transfers"><h2>أخبار الانتقالات</h2><p class="stamp" id="transfers-stamp"></p><div id="transfers-box"></div></section>
+<section id="analysis"><h2>تحليلات تكتيكية</h2><p class="stamp" id="analysis-stamp"></p><div id="analysis-box"></div></section>
+</main>
+<footer><div class="wrap">© عالم كرة القدم — جميع الحقوق محفوظة لأصحابها، والبيانات من مصادرها المذكورة.</div></footer>
+<script>
+/* ===== بيانات الموقع: أضف هنا بيانات حقيقية من مصدر موثوق فقط ===== */
+const DATA = {
+  news:      {updated:null, items:[]}, // {title, summary, url, source, date, image?}
+  matches:   {updated:null, items:[]}, // {league, date, home, away, status:'scheduled|live|finished', homeScore, awayScore}
+  standings: {updated:null, items:[]}, // {league, table:[{team,p,w,d,l,gf,ga,pts}]}
+  scorers:   {updated:null, items:[]}, // {player, team, league, goals, assists}
+  transfers: {updated:null, items:[]}, // {player, from, to, fee, status:'rumor|official', source, date}
+  analysis:  {updated:null, items:[]}  // {title, summary, author, date, url?}
+};
+const EMPTY = 'لا توجد بيانات بعد. أضف بيانات حقيقية من مصدر موثوق في كائن DATA داخل الكود.';
+/* ===== منطق العرض ===== */
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const url = u => /^https?:\/\//.test(u) ? esc(u) : '#';
+const fmt = d => { const t = new Date(d); return d && !isNaN(t) ? new Intl.DateTimeFormat('ar', {dateStyle:'medium', timeStyle:'short'}).format(t) : ''; };
+const STATE = {matches:'', standings:''};
+const select = (key, options) => `<label class="sel">اختر الدوري
+<select data-filter="${key}">${options.map(o => `<option value="${esc(o)}" ${o === STATE[key] ? 'selected' : ''}>${esc(o)}</option>`).join('')}</select></label>`;
+const table = (head, rows) => `<div class="scroll"><table><thead><tr>${head.map(h => `<th>${h}</th>`).join('')}</tr></thead><tbody>${rows.join('')}</tbody></table></div>`;
+const R = {
+news: d => `<div class="grid">${d.items.map(n => `<article class="card">${n.image ? `<img loading="lazy" src="${url(n.image)}" alt="">` : ''}<div class="pad"><small>${esc(n.source)} ${fmt(n.date)}</small><h3><a href="${url(n.url)}" target="_blank" rel="noopener">${esc(n.title)}</a></h3><p>${esc(n.summary)}</p></div></article>`).join('')}</div>`,
+matches: d => {
+const leagues = [...new Set(d.items.map(m => m.league))];
+STATE.matches = leagues.includes(STATE.matches) ? STATE.matches : leagues[0];
+const list = d.items.filter(m => m.league === STATE.matches).sort((a, b) => new Date(a.date) - new Date(b.date));
+const mid = m => m.status === 'finished' || m.status === 'live' ? `<b class="score">${esc(m.homeScore)} - ${esc(m.awayScore)}</b><small>${m.status === 'live' ? 'مباشر' : 'انتهت'}</small>` : `<b class="score">${fmt(m.date)}</b>`;
+return select('matches', leagues) + list.map(m => `<div class="match"><span>${esc(m.home)}</span><div class="mid">${mid(m)}</div><span>${esc(m.away)}</span></div>`).join('');
+},
+standings: d => {
+const leagues = d.items.map(l => l.league);
+STATE.standings = leagues.includes(STATE.standings) ? STATE.standings : leagues[0];
+const l = d.items.find(x => x.league === STATE.standings);
+return select('standings', leagues) + table(['#','الفريق','لعب','فوز','تعادل','خسارة','له','عليه','النقاط'], l.table.map((r, i) => `<tr><td>${i + 1}</td><td>${esc(r.team)}</td><td>${esc(r.p)}</td><td>${esc(r.w)}</td><td>${esc(r.d)}</td><td>${esc(r.l)}</td><td>${esc(r.gf)}</td><td>${esc(r.ga)}</td><td><b>${esc(r.pts)}</b></td></tr>`));
+},
+scorers: d => table(['#','اللاعب','الفريق','الدوري','أهداف','تمريرات حاسمة'], [...d.items].sort((a, b) => b.goals - a.goals).map((p, i) => `<tr><td>${i + 1}</td><td>${esc(p.player)}</td><td>${esc(p.team)}</td><td>${esc(p.league)}</td><td><b>${esc(p.goals)}</b></td><td>${esc(p.assists)}</td></tr>`)),
+transfers: d => `<div class="grid">${d.items.map(t => `<article class="card pad"><small>${t.status === 'official' ? 'رسمي' : 'إشاعة'} - ${esc(t.source)} ${fmt(t.date)}</small><h3>${esc(t.player)}</h3><p>${esc(t.from)} ← ${esc(t.to)}</p><p>${esc(t.fee)}</p></article>`).join('')}</div>`,
+analysis: d => `<div class="grid">${d.items.map(a => `<article class="card pad"><small>${esc(a.author)} ${fmt(a.date)}</small><h3>${a.url ? `<a href="${url(a.url)}">${esc(a.title)}</a>` : esc(a.title)}</h3><p>${esc(a.summary)}</p></article>`).join('')}</div>`
+};
+function paint(name) {
+const d = DATA[name];
+$(`#${name}-stamp`).textContent = d.updated ? 'آخر تحديث: ' + fmt(d.updated) : '';
+$(`#${name}-box`).innerHTML = d.items.length ? R[name](d) : `<div class="empty">${EMPTY}</div>`;
+}
+document.addEventListener('change', e => { const k = e.target.dataset.filter; if (k) { STATE[k] = e.target.value; paint(k); } });
+$('.menu').addEventListener('click', e => { const open = $('#nav').classList.toggle('open'); e.currentTarget.setAttribute('aria-expanded', open); });
+$('#nav').addEventListener('click', () => $('#nav').classList.remove('open'));
+Object.keys(R).forEach(paint);
+</script>
+</body>
+</html>
