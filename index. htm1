@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>عالم كرة القدم</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #071b13, #123d2a, #000);
+            color: white;
+            text-align: center;
+        }
+
+        header {
+            padding: 30px;
+            background: #06140e;
+        }
+
+        h1 {
+            color: #00ff88;
+        }
+
+        section {
+            padding: 40px 15px;
+        }
+
+        .card {
+            background: #153b2b;
+            margin: 15px;
+            padding: 25px;
+            border-radius: 15px;
+        }
+
+        footer {
+            padding: 20px;
+            background: #06140e;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>⚽ عالم كرة القدم</h1>
+    <p>منصتك الشاملة لأخبار وتحليلات كرة القدم</p>
+</header>
+
+<section>
+    <div class="card">
+        <h2>📊 التحليلات الرياضية</h2>
+        <p>تحليلات وإحصائيات المباريات واللاعبين.</p>
+    </div>
+
+    <div class="card">
+        <h2>🏆 أخبار كرة القدم</h2>
+        <p>تابع آخر أخبار الأندية والبطولات العالمية.</p>
+    </div>
+
+    <div class="card">
+        <h2>⚽ تقييمات اللاعبين</h2>
+        <p>تعرف على أداء اللاعبين ومستوياتهم.</p>
+    </div>
+</section>
+
+<footer>
+    <p>جميع الحقوق محفوظة © 2026</p>
+</footer>
+
+</body>
+</html>
