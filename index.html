@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
@@ -7,6 +6,8 @@
 <title>عالم كرة القدم</title>
 <meta name="description" content="أخبار كرة القدم العالمية ونتائج المباريات والترتيب والهدافون والانتقالات والتحليلات التكتيكية.">
 <meta name="theme-color" content="#050505">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#050505;--panel:#0d1220;--line:#1b2a4a;--blue:#1e6fff;--blue2:#6aa5ff;--text:#eef3ff;--mute:#8c9ab8;--r:10px}
@@ -51,85 +52,133 @@ th{background:var(--panel);color:var(--blue2)}td:nth-child(2){text-align:right}
 .empty{border:1px dashed var(--line);border-radius:var(--r);padding:28px 16px;text-align:center;color:var(--mute)}
 footer{margin-top:60px;padding:24px 0;border-top:1px solid var(--line);color:var(--mute);font-size:.85rem;text-align:center}
 @media(max-width:720px){
-.menu{display:block}
-nav{display:none;position:absolute;top:60px;right:0;left:0;flex-direction:column;gap:0;background:var(--bg);border-bottom:1px solid var(--line)}
-nav.open{display:flex}nav a{padding:12px 20px;border-top:1px solid var(--line)}
-.match{grid-template-columns:1fr 100px 1fr;font-size:.9rem}
+ .menu{display:block}
+ nav{display:none;position:absolute;top:60px;right:0;left:0;flex-direction:column;gap:0;background:var(--bg);border-bottom:1px solid var(--line)}
+ nav.open{display:flex}nav a{padding:12px 20px;border-top:1px solid var(--line)}
+ .match{grid-template-columns:1fr 100px 1fr;font-size:.9rem}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<header class="top"><div class="wrap bar">
-<a class="logo" href="#top">عالم كرة القدم</a>
-<button class="menu" aria-label="القائمة" aria-expanded="false">☰</button>
-<nav id="nav"><a href="#news">الأخبار</a><a href="#matches">المباريات</a><a href="#standings">الترتيب</a><a href="#scorers">الهدافون</a><a href="#transfers">الانتقالات</a><a href="#analysis">التحليلات</a></nav>
-</div></header>
+<header class="top">
+  <div class="wrap bar">
+    <a class="logo" href="#top">عالم كرة القدم</a>
+    <button class="menu" aria-label="القائمة" aria-expanded="false">☰</button>
+    <nav id="nav">
+      <a href="#news">الأخبار</a><a href="#matches">المباريات</a><a href="#standings">الترتيب</a>
+      <a href="#scorers">الهدافون</a><a href="#transfers">الانتقالات</a><a href="#analysis">التحليلات</a>
+    </nav>
+  </div>
+</header>
+
 <section class="hero" id="top">
-<div class="pitch" aria-hidden="true"><i class="c"></i><i class="l"></i><i class="b1"></i><i class="b2"></i></div>
-<div class="wrap hero-in">
-<h1>كل كرة القدم في مكان واحد</h1>
-<p>أخبار، نتائج، ترتيب، هدافون، انتقالات وتحليلات تكتيكية.</p>
-<div class="cta"><a class="btn" href="#matches">مباريات اليوم</a><a class="btn ghost" href="#analysis">اقرأ التحليلات</a></div>
-</div>
+  <div class="pitch" aria-hidden="true"><i class="c"></i><i class="l"></i><i class="b1"></i><i class="b2"></i></div>
+  <div class="wrap hero-in">
+    <h1>كل كرة القدم في مكان واحد</h1>
+    <p>أخبار، نتائج، ترتيب، هدافون، انتقالات وتحليلات تكتيكية.</p>
+    <div class="cta"><a class="btn" href="#matches">مباريات اليوم</a><a class="btn ghost" href="#analysis">اقرأ التحليلات</a></div>
+  </div>
 </section>
+
 <main class="wrap">
-<section id="news"><h2>أخبار كرة القدم</h2><p class="stamp" id="news-stamp"></p><div id="news-box"></div></section>
-<section id="matches"><h2>نتائج ومواعيد المباريات</h2><p class="stamp" id="matches-stamp"></p><div id="matches-box"></div></section>
-<section id="standings"><h2>ترتيب الدوريات</h2><p class="stamp" id="standings-stamp"></p><div id="standings-box"></div></section>
-<section id="scorers"><h2>الهدافون والإحصائيات</h2><p class="stamp" id="scorers-stamp"></p><div id="scorers-box"></div></section>
-<section id="transfers"><h2>أخبار الانتقالات</h2><p class="stamp" id="transfers-stamp"></p><div id="transfers-box"></div></section>
-<section id="analysis"><h2>تحليلات تكتيكية</h2><p class="stamp" id="analysis-stamp"></p><div id="analysis-box"></div></section>
+  <section id="news"><h2>أخبار كرة القدم</h2><p class="stamp" id="news-stamp"></p><div id="news-box"></div></section>
+  <section id="matches"><h2>نتائج ومواعيد المباريات</h2><p class="stamp" id="matches-stamp"></p><div id="matches-box"></div></section>
+  <section id="standings"><h2>ترتيب الدوريات</h2><p class="stamp" id="standings-stamp"></p><div id="standings-box"></div></section>
+  <section id="scorers"><h2>الهدافون والإحصائيات</h2><p class="stamp" id="scorers-stamp"></p><div id="scorers-box"></div></section>
+  <section id="transfers"><h2>أخبار الانتقالات</h2><p class="stamp" id="transfers-stamp"></p><div id="transfers-box"></div></section>
+  <section id="analysis"><h2>تحليلات تكتيكية</h2><p class="stamp" id="analysis-stamp"></p><div id="analysis-box"></div></section>
 </main>
+
 <footer><div class="wrap">© عالم كرة القدم — جميع الحقوق محفوظة لأصحابها، والبيانات من مصادرها المذكورة.</div></footer>
 <script>
-/* ===== بيانات الموقع: أضف هنا بيانات حقيقية من مصدر موثوق فقط ===== */
-const DATA = {
-  news:      {updated:null, items:[]}, // {title, summary, url, source, date, image?}
-  matches:   {updated:null, items:[]}, // {league, date, home, away, status:'scheduled|live|finished', homeScore, awayScore}
-  standings: {updated:null, items:[]}, // {league, table:[{team,p,w,d,l,gf,ga,pts}]}
-  scorers:   {updated:null, items:[]}, // {player, team, league, goals, assists}
-  transfers: {updated:null, items:[]}, // {player, from, to, fee, status:'rumor|official', source, date}
-  analysis:  {updated:null, items:[]}  // {title, summary, author, date, url?}
+// إعدادات الموقع — عدّل هنا فقط
+const CONFIG = {
+  dataPath: 'data/',   // مجلد ملفات JSON
+  emptyText: 'لا توجد بيانات بعد. أضف البيانات من مصدر موثوق في ملف JSON الخاص بهذا القسم (انظر README).'
 };
-const EMPTY = 'لا توجد بيانات بعد. أضف بيانات حقيقية من مصدر موثوق في كائن DATA داخل الكود.';
-/* ===== منطق العرض ===== */
+// بيانات مضمّنة (أضف عناصرك هنا إن لم تستخدم ملفات data/*.json)
+const EMBEDDED = {
+  news: {updated: null, items: []},
+  matches: {updated: null, items: []},
+  standings: {updated: null, items: []},
+  scorers: {updated: null, items: []},
+  transfers: {updated: null, items: []},
+  analysis: {updated: null, items: []}
+};
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const url = u => /^https?:\/\//.test(u) ? esc(u) : '#';
 const fmt = d => { const t = new Date(d); return d && !isNaN(t) ? new Intl.DateTimeFormat('ar', {dateStyle:'medium', timeStyle:'short'}).format(t) : ''; };
-const STATE = {matches:'', standings:''};
-const select = (key, options) => `<label class="sel">اختر الدوري
-<select data-filter="${key}">${options.map(o => `<option value="${esc(o)}" ${o === STATE[key] ? 'selected' : ''}>${esc(o)}</option>`).join('')}</select></label>`;
-const table = (head, rows) => `<div class="scroll"><table><thead><tr>${head.map(h => `<th>${h}</th>`).join('')}</tr></thead><tbody>${rows.join('')}</tbody></table></div>`;
-const R = {
-news: d => `<div class="grid">${d.items.map(n => `<article class="card">${n.image ? `<img loading="lazy" src="${url(n.image)}" alt="">` : ''}<div class="pad"><small>${esc(n.source)} ${fmt(n.date)}</small><h3><a href="${url(n.url)}" target="_blank" rel="noopener">${esc(n.title)}</a></h3><p>${esc(n.summary)}</p></div></article>`).join('')}</div>`,
-matches: d => {
-const leagues = [...new Set(d.items.map(m => m.league))];
-STATE.matches = leagues.includes(STATE.matches) ? STATE.matches : leagues[0];
-const list = d.items.filter(m => m.league === STATE.matches).sort((a, b) => new Date(a.date) - new Date(b.date));
-const mid = m => m.status === 'finished' || m.status === 'live' ? `<b class="score">${esc(m.homeScore)} - ${esc(m.awayScore)}</b><small>${m.status === 'live' ? 'مباشر' : 'انتهت'}</small>` : `<b class="score">${fmt(m.date)}</b>`;
-return select('matches', leagues) + list.map(m => `<div class="match"><span>${esc(m.home)}</span><div class="mid">${mid(m)}</div><span>${esc(m.away)}</span></div>`).join('');
-},
-standings: d => {
-const leagues = d.items.map(l => l.league);
-STATE.standings = leagues.includes(STATE.standings) ? STATE.standings : leagues[0];
-const l = d.items.find(x => x.league === STATE.standings);
-return select('standings', leagues) + table(['#','الفريق','لعب','فوز','تعادل','خسارة','له','عليه','النقاط'], l.table.map((r, i) => `<tr><td>${i + 1}</td><td>${esc(r.team)}</td><td>${esc(r.p)}</td><td>${esc(r.w)}</td><td>${esc(r.d)}</td><td>${esc(r.l)}</td><td>${esc(r.gf)}</td><td>${esc(r.ga)}</td><td><b>${esc(r.pts)}</b></td></tr>`));
-},
-scorers: d => table(['#','اللاعب','الفريق','الدوري','أهداف','تمريرات حاسمة'], [...d.items].sort((a, b) => b.goals - a.goals).map((p, i) => `<tr><td>${i + 1}</td><td>${esc(p.player)}</td><td>${esc(p.team)}</td><td>${esc(p.league)}</td><td><b>${esc(p.goals)}</b></td><td>${esc(p.assists)}</td></tr>`)),
-transfers: d => `<div class="grid">${d.items.map(t => `<article class="card pad"><small>${t.status === 'official' ? 'رسمي' : 'إشاعة'} - ${esc(t.source)} ${fmt(t.date)}</small><h3>${esc(t.player)}</h3><p>${esc(t.from)} ← ${esc(t.to)}</p><p>${esc(t.fee)}</p></article>`).join('')}</div>`,
-analysis: d => `<div class="grid">${d.items.map(a => `<article class="card pad"><small>${esc(a.author)} ${fmt(a.date)}</small><h3>${a.url ? `<a href="${url(a.url)}">${esc(a.title)}</a>` : esc(a.title)}</h3><p>${esc(a.summary)}</p></article>`).join('')}</div>`
-};
-function paint(name) {
-const d = DATA[name];
-$(`#${name}-stamp`).textContent = d.updated ? 'آخر تحديث: ' + fmt(d.updated) : '';
-$(`#${name}-box`).innerHTML = d.items.length ? R[name](d) : `<div class="empty">${EMPTY}</div>`;
+const DATA = {}, STATE = {matches:'', standings:''};
+
+async function load(name) {
+  try {
+    const r = await fetch(`${CONFIG.dataPath}${name}.json`, {cache:'no-cache'});
+    if (!r.ok) throw new Error(r.status);
+    const j = await r.json();
+    return j.items && j.items.length ? j : (EMBEDDED[name] || j);
+  } catch { return EMBEDDED[name] || {updated:null, items:[], error:true}; }
 }
-document.addEventListener('change', e => { const k = e.target.dataset.filter; if (k) { STATE[k] = e.target.value; paint(k); } });
-$('.menu').addEventListener('click', e => { const open = $('#nav').classList.toggle('open'); e.currentTarget.setAttribute('aria-expanded', open); });
+
+const select = (key, options) => `<label class="sel">اختر الدوري
+  <select data-filter="${key}">${options.map(o => `<option value="${esc(o)}" ${o === STATE[key] ? 'selected' : ''}>${esc(o)}</option>`).join('')}</select></label>`;
+const table = (head, rows) => `<div class="scroll"><table><thead><tr>${head.map(h => `<th>${h}</th>`).join('')}</tr></thead><tbody>${rows.join('')}</tbody></table></div>`;
+
+const R = {
+  news: d => `<div class="grid">${d.items.map(n => `<article class="card">
+    ${n.image ? `<img loading="lazy" src="${url(n.image)}" alt="">` : ''}
+    <div class="pad"><small>${esc(n.source)} ${fmt(n.date)}</small>
+    <h3><a href="${url(n.url)}" target="_blank" rel="noopener">${esc(n.title)}</a></h3><p>${esc(n.summary)}</p></div></article>`).join('')}</div>`,
+
+  matches: d => {
+    const leagues = [...new Set(d.items.map(m => m.league))];
+    STATE.matches = leagues.includes(STATE.matches) ? STATE.matches : leagues[0];
+    const list = d.items.filter(m => m.league === STATE.matches).sort((a, b) => new Date(a.date) - new Date(b.date));
+    const mid = m => m.status === 'finished' || m.status === 'live'
+      ? `<b class="score">${esc(m.homeScore)} - ${esc(m.awayScore)}</b><small>${m.status === 'live' ? 'مباشر' : 'انتهت'}</small>`
+      : `<b class="score">${fmt(m.date)}</b>`;
+    return select('matches', leagues) + list.map(m => `<div class="match"><span>${esc(m.home)}</span><div class="mid">${mid(m)}</div><span>${esc(m.away)}</span></div>`).join('');
+  },
+
+  standings: d => {
+    const leagues = d.items.map(l => l.league);
+    STATE.standings = leagues.includes(STATE.standings) ? STATE.standings : leagues[0];
+    const l = d.items.find(x => x.league === STATE.standings);
+    return select('standings', leagues) + table(['#', 'الفريق', 'لعب', 'فوز', 'تعادل', 'خسارة', 'له', 'عليه', 'النقاط'],
+      l.table.map((r, i) => `<tr><td>${i + 1}</td><td>${esc(r.team)}</td><td>${esc(r.p)}</td><td>${esc(r.w)}</td><td>${esc(r.d)}</td><td>${esc(r.l)}</td><td>${esc(r.gf)}</td><td>${esc(r.ga)}</td><td><b>${esc(r.pts)}</b></td></tr>`));
+  },
+
+  scorers: d => table(['#', 'اللاعب', 'الفريق', 'الدوري', 'أهداف', 'تمريرات حاسمة'],
+    [...d.items].sort((a, b) => b.goals - a.goals).map((p, i) => `<tr><td>${i + 1}</td><td>${esc(p.player)}</td><td>${esc(p.team)}</td><td>${esc(p.league)}</td><td><b>${esc(p.goals)}</b></td><td>${esc(p.assists)}</td></tr>`)),
+
+  transfers: d => `<div class="grid">${d.items.map(t => `<article class="card pad">
+    <small>${t.status === 'official' ? 'رسمي' : 'إشاعة'} - ${esc(t.source)} ${fmt(t.date)}</small>
+    <h3>${esc(t.player)}</h3><p>${esc(t.from)} ← ${esc(t.to)}</p><p>${esc(t.fee)}</p></article>`).join('')}</div>`,
+
+  analysis: d => `<div class="grid">${d.items.map(a => `<article class="card pad">
+    <small>${esc(a.author)} ${fmt(a.date)}</small>
+    <h3>${a.url ? `<a href="${url(a.url)}">${esc(a.title)}</a>` : esc(a.title)}</h3><p>${esc(a.summary)}</p></article>`).join('')}</div>`
+};
+
+function paint(name) {
+  const d = DATA[name];
+  $(`#${name}-stamp`).textContent = d.error ? '' : d.updated ? 'آخر تحديث: ' + fmt(d.updated) : '';
+  $(`#${name}-box`).innerHTML = d.items && d.items.length ? R[name](d)
+    : `<div class="empty">${d.error ? 'تعذّر تحميل ملف هذا القسم. تأكد من وجوده في مجلد data.' : CONFIG.emptyText}</div>`;
+}
+
+document.addEventListener('change', e => {
+  const k = e.target.dataset.filter;
+  if (k) { STATE[k] = e.target.value; paint(k); }
+});
+$('.menu').addEventListener('click', e => {
+  const open = $('#nav').classList.toggle('open');
+  e.currentTarget.setAttribute('aria-expanded', open);
+});
 $('#nav').addEventListener('click', () => $('#nav').classList.remove('open'));
-Object.keys(R).forEach(paint);
+
+Object.keys(R).forEach(async n => { DATA[n] = await load(n); paint(n); });
 </script>
 </body>
 </html>
